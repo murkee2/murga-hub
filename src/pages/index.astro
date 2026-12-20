@@ -12,35 +12,40 @@ import platforms from "../data/platforms.json";
     <link
       rel="icon"
       type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23f5f0e6'/%3E%3Cpath d='m32 14 11 8-4 13H25l-4-13 11-8Zm0 0V7m-11 15-11-1m15 14-7 11m19-11 7 11m-3-24 11-1' fill='none' stroke='%2311100d' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101b2b'/%3E%3Cpath d='M14 42V29l18-10 18 10v13' fill='none' stroke='%23a8ddf5' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M21 44V31l11-6 11 6v13M21 31l11-6 11 6M32 25v19' fill='none' stroke='%23edf5fa' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M20 16h24l-3-7H23l-3 7Z' fill='%237fb3ca'/%3E%3Cpath d='M22 16c2-5 18-5 20 0M25 12l14 0' fill='none' stroke='%23edf5fa' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='40' cy='6' r='4' fill='%23edf5fa'/%3E%3Ccircle cx='32' cy='49' r='2' fill='%23e9a66a'/%3E%3C/svg%3E"
     />
     <title>MURGAHUB — Sportski linkovi</title>
   </head>
   <body>
     <div class="snowfall" aria-hidden="true">
-      <i style="--x:3%;--s:8px;--d:18s;--delay:-11s"></i>
-      <i style="--x:9%;--s:5px;--d:23s;--delay:-4s"></i>
-      <i style="--x:15%;--s:10px;--d:20s;--delay:-15s"></i>
-      <i style="--x:21%;--s:4px;--d:26s;--delay:-8s"></i>
-      <i style="--x:27%;--s:7px;--d:19s;--delay:-13s"></i>
-      <i style="--x:33%;--s:5px;--d:24s;--delay:-2s"></i>
-      <i style="--x:39%;--s:9px;--d:21s;--delay:-16s"></i>
-      <i style="--x:45%;--s:4px;--d:28s;--delay:-7s"></i>
-      <i style="--x:51%;--s:7px;--d:22s;--delay:-12s"></i>
-      <i style="--x:57%;--s:5px;--d:25s;--delay:-18s"></i>
-      <i style="--x:63%;--s:11px;--d:19s;--delay:-6s"></i>
-      <i style="--x:69%;--s:6px;--d:27s;--delay:-14s"></i>
-      <i style="--x:75%;--s:4px;--d:23s;--delay:-9s"></i>
-      <i style="--x:81%;--s:8px;--d:21s;--delay:-17s"></i>
-      <i style="--x:87%;--s:5px;--d:29s;--delay:-5s"></i>
-      <i style="--x:93%;--s:9px;--d:20s;--delay:-10s"></i>
+      <i class="flake flake--small" style="--x:3%;--s:10px;--d:19s;--delay:-11s;--drift:24px"></i>
+      <i class="flake" style="--x:8%;--s:17px;--d:23s;--delay:-4s;--drift:-18px"></i>
+      <i class="flake flake--soft" style="--x:14%;--s:13px;--d:27s;--delay:-15s;--drift:32px"></i>
+      <i class="flake flake--small" style="--x:19%;--s:8px;--d:21s;--delay:-8s;--drift:-26px"></i>
+      <i class="flake" style="--x:25%;--s:16px;--d:18s;--delay:-13s;--drift:20px"></i>
+      <i class="flake flake--small" style="--x:31%;--s:9px;--d:29s;--delay:-2s;--drift:-15px"></i>
+      <i class="flake" style="--x:37%;--s:20px;--d:25s;--delay:-16s;--drift:38px"></i>
+      <i class="flake flake--soft" style="--x:43%;--s:12px;--d:31s;--delay:-7s;--drift:-22px"></i>
+      <i class="flake" style="--x:49%;--s:15px;--d:22s;--delay:-12s;--drift:28px"></i>
+      <i class="flake flake--small" style="--x:55%;--s:8px;--d:26s;--delay:-18s;--drift:-19px"></i>
+      <i class="flake" style="--x:61%;--s:18px;--d:20s;--delay:-6s;--drift:30px"></i>
+      <i class="flake flake--soft" style="--x:67%;--s:11px;--d:28s;--delay:-14s;--drift:-34px"></i>
+      <i class="flake flake--small" style="--x:73%;--s:9px;--d:24s;--delay:-9s;--drift:17px"></i>
+      <i class="flake" style="--x:79%;--s:19px;--d:21s;--delay:-17s;--drift:-30px"></i>
+      <i class="flake flake--soft" style="--x:85%;--s:12px;--d:30s;--delay:-5s;--drift:24px"></i>
+      <i class="flake" style="--x:91%;--s:15px;--d:23s;--delay:-10s;--drift:-21px"></i>
+      <i class="flake flake--foreground" style="--x:96%;--s:24px;--d:26s;--delay:-20s;--drift:-42px"></i>
+      <i class="flake flake--foreground" style="--x:22%;--s:28px;--d:34s;--delay:-26s;--drift:46px"></i>
     </div>
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="winter-landscape" aria-hidden="true"></div>
     <div class="page">
       <header class="site-header">
         <p class="wordmark" aria-label="MURGAHUB">
           <span class="beanie" aria-hidden="true"><span></span></span>
           MURGA<span>HUB</span>
         </p>
+        <span class="winter-edition">WINTER EDITION</span>
       </header>
 
       <main>
@@ -60,11 +65,12 @@ import platforms from "../data/platforms.json";
                     <p>{platform.description}</p>
                   </div>
                   <span class="platform-meta">
-                    <span class="platform-tag">{platform.tag}</span>
+                    {platform.star && (
+                      <span class="platform-star" aria-label="Najkvalitetniji" title="Najkvalitetniji">★</span>
+                    )}
                     <span class="platform-arrow" aria-hidden="true">
-                      <svg viewBox="0 0 20 20">
-                        <path d="M4.5 10h11m-4.5-4.5 4.5 4.5-4.5 4.5" />
-                      </svg>
+                      <span class="action-dot"></span>
+                      <span class="action-label">OTVORI</span>
                     </span>
                   </span>
                 </a>
@@ -108,10 +114,10 @@ import platforms from "../data/platforms.json";
     margin: 0;
     overflow-x: hidden;
     background:
-      radial-gradient(circle at 12% 18%, rgba(168, 221, 245, .11), transparent 24rem),
-      radial-gradient(circle at 88% 28%, rgba(233, 166, 106, .07), transparent 22rem),
-      radial-gradient(circle at 50% 100%, rgba(168, 221, 245, .08), transparent 30rem),
-      linear-gradient(145deg, #0d1725 0%, var(--navy) 48%, #151f31 100%);
+      radial-gradient(ellipse 42% 38% at 8% 46%, rgba(122, 193, 229, .22), transparent 72%),
+      radial-gradient(ellipse 38% 42% at 92% 34%, rgba(184, 224, 246, .16), transparent 70%),
+      radial-gradient(ellipse 55% 20% at 50% 98%, rgba(168, 221, 245, .13), transparent 76%),
+      linear-gradient(145deg, #091422 0%, #101b2b 44%, #132238 72%, #0b1828 100%);
     color: var(--frost);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
@@ -121,11 +127,12 @@ import platforms from "../data/platforms.json";
     position: fixed;
     z-index: -2;
     inset: 0;
-    opacity: .12;
+    opacity: .16;
     background-image:
-      linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
-      radial-gradient(rgba(255, 255, 255, .16) .7px, transparent .7px);
-    background-size: 54px 54px, 7px 7px;
+      radial-gradient(circle at 20% 30%, rgba(237, 245, 250, .28) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 70% 65%, rgba(168, 221, 245, .22) 0 1px, transparent 1.5px),
+      linear-gradient(rgba(255, 255, 255, .018) 1px, transparent 1px);
+    background-size: 13px 13px, 19px 19px, 54px 54px;
     content: "";
     pointer-events: none;
   }
@@ -134,9 +141,41 @@ import platforms from "../data/platforms.json";
     position: fixed;
     z-index: -1;
     inset: 0;
-    background: linear-gradient(90deg, rgba(168, 221, 245, .025), transparent 18%, transparent 82%, rgba(233, 166, 106, .025));
+    background:
+      linear-gradient(90deg, rgba(168, 221, 245, .14), transparent 9%, transparent 91%, rgba(168, 221, 245, .11)),
+      radial-gradient(ellipse 16% 50% at 0 55%, rgba(168, 221, 245, .11), transparent 70%),
+      radial-gradient(ellipse 16% 50% at 100% 55%, rgba(237, 245, 250, .09), transparent 70%);
     content: "";
     pointer-events: none;
+  }
+
+  .aurora {
+    position: fixed;
+    z-index: 0;
+    top: -18%;
+    left: 8%;
+    width: 84%;
+    height: 54%;
+    opacity: .12;
+    filter: blur(28px);
+    background:
+      radial-gradient(ellipse at 28% 40%, rgba(168, 221, 245, .58), transparent 38%),
+      radial-gradient(ellipse at 68% 38%, rgba(104, 186, 215, .42), transparent 42%);
+    transform: rotate(-8deg);
+    transform-origin: 50% 100%;
+    animation: aurora-breathe 14s ease-in-out infinite alternate;
+    pointer-events: none;
+  }
+
+  @keyframes aurora-breathe {
+    0% {
+      opacity: .08;
+      transform: translate3d(-1%, 0, 0) rotate(-8deg) scale(.96);
+    }
+    100% {
+      opacity: .16;
+      transform: translate3d(1.5%, 2%, 0) rotate(-5deg) scale(1.04);
+    }
   }
 
   .snowfall {
@@ -151,12 +190,35 @@ import platforms from "../data/platforms.json";
     position: absolute;
     top: -20px;
     left: var(--x);
+    display: grid;
+    place-items: center;
     width: var(--s);
     height: var(--s);
-    border-radius: 50%;
-    background: rgba(237, 245, 250, .7);
-    box-shadow: 0 0 8px rgba(168, 221, 245, .35);
+    color: rgba(237, 245, 250, .82);
+    font-size: var(--s);
+    line-height: 1;
+    text-shadow: 0 0 7px rgba(168, 221, 245, .45);
     animation: snowfall var(--d) linear var(--delay) infinite;
+    will-change: transform;
+  }
+
+  .snowfall i::before {
+    content: "❄";
+  }
+
+  .flake--small {
+    opacity: .72;
+  }
+
+  .flake--soft {
+    opacity: .58;
+    filter: blur(.55px);
+  }
+
+  .flake--foreground {
+    z-index: 3;
+    opacity: .84;
+    filter: drop-shadow(0 0 5px rgba(168, 221, 245, .38));
   }
 
   @keyframes snowfall {
@@ -168,12 +230,51 @@ import platforms from "../data/platforms.json";
       opacity: .65;
     }
     55% {
-      transform: translate3d(18px, 55vh, 0);
+      transform: translate3d(var(--drift), 55vh, 0) rotate(170deg);
     }
     100% {
-      transform: translate3d(-12px, 105vh, 0);
+      transform: translate3d(calc(var(--drift) * -.55), 105vh, 0) rotate(360deg);
       opacity: .1;
     }
+  }
+
+  .winter-landscape {
+    position: fixed;
+    z-index: 0;
+    left: 0;
+    right: 0;
+    bottom: -24px;
+    height: clamp(110px, 24vh, 220px);
+    opacity: .38;
+    background:
+      linear-gradient(168deg, transparent 58%, rgba(130, 177, 201, .14) 58.5%, transparent 59.5%) 0 0 / 180px 100%,
+      linear-gradient(12deg, transparent 61%, rgba(168, 221, 245, .11) 61.5%, transparent 62.5%) 30px 0 / 220px 100%,
+      radial-gradient(ellipse at 12% 95%, rgba(237, 245, 250, .12), transparent 18%),
+      radial-gradient(ellipse at 82% 98%, rgba(168, 221, 245, .10), transparent 22%),
+      linear-gradient(180deg, transparent 58%, rgba(237, 245, 250, .055) 59%, rgba(168, 221, 245, .075) 100%);
+    clip-path: polygon(0 100%, 0 70%, 4% 58%, 8% 68%, 14% 48%, 20% 66%, 27% 52%, 33% 71%, 40% 44%, 47% 66%, 54% 49%, 61% 68%, 68% 43%, 75% 65%, 82% 48%, 89% 67%, 95% 53%, 100% 65%, 100% 100%);
+    pointer-events: none;
+  }
+
+  .winter-landscape::before,
+  .winter-landscape::after {
+    position: absolute;
+    bottom: 18%;
+    width: 160px;
+    height: 70%;
+    opacity: .48;
+    background:
+      linear-gradient(150deg, transparent 49%, rgba(7, 18, 31, .94) 50%) 0 0 / 54px 100%,
+      linear-gradient(210deg, transparent 49%, rgba(7, 18, 31, .94) 50%) 54px 0 / 54px 100%;
+    content: "";
+  }
+
+  .winter-landscape::before {
+    left: -28px;
+  }
+
+  .winter-landscape::after {
+    right: -24px;
   }
 
   .page {
@@ -184,7 +285,8 @@ import platforms from "../data/platforms.json";
   }
 
   .site-header {
-    min-height: 78px;
+    position: relative;
+    min-height: 88px;
     display: flex;
     align-items: center;
     border-bottom: 1px solid rgba(168, 221, 245, .17);
@@ -196,11 +298,13 @@ import platforms from "../data/platforms.json";
     margin: 0;
     color: var(--frost);
     font-family: var(--font-display);
-    font-size: clamp(1.05rem, 4vw, 1.28rem);
+    font-size: clamp(1.14rem, 4.6vw, 1.42rem);
     font-weight: 800;
     letter-spacing: -.065em;
     text-decoration: none;
-    text-shadow: 0 0 18px rgba(168, 221, 245, .16);
+    text-shadow:
+      0 0 18px rgba(168, 221, 245, .16),
+      0 0 4px rgba(237, 245, 250, .12);
   }
 
   .wordmark > span:not(.beanie) {
@@ -210,16 +314,17 @@ import platforms from "../data/platforms.json";
   .beanie {
     position: absolute;
     z-index: 2;
-    top: -12px;
-    left: 69%;
-    width: 22px;
-    height: 10px;
+    top: -16px;
+    left: 68%;
+    width: 30px;
+    height: 14px;
     border: 1px solid rgba(237, 245, 250, .55);
-    border-radius: 11px 11px 2px 2px;
+    border-radius: 15px 15px 3px 3px;
     background:
-      repeating-linear-gradient(90deg, rgba(168, 221, 245, .24) 0 2px, transparent 2px 4px),
-      linear-gradient(135deg, #294763, #88c7e7);
-    box-shadow: 0 2px 7px rgba(168, 221, 245, .14);
+      repeating-linear-gradient(90deg, rgba(237, 245, 250, .34) 0 1px, transparent 1px 5px),
+      repeating-linear-gradient(0deg, rgba(168, 221, 245, .18) 0 1px, transparent 1px 4px),
+      linear-gradient(135deg, #365a78, #96c8df);
+    box-shadow: 0 3px 9px rgba(168, 221, 245, .18);
     transform: rotate(-4deg);
   }
 
@@ -227,22 +332,34 @@ import platforms from "../data/platforms.json";
     position: absolute;
     left: -2px;
     bottom: -3px;
-    width: 24px;
-    height: 4px;
-    border-radius: 3px;
-    background: #dcecf4;
+    width: 32px;
+    height: 5px;
+    border-radius: 4px;
+    background: repeating-linear-gradient(90deg, #edf5fa 0 3px, #a8ddf5 3px 5px);
     content: "";
   }
 
   .beanie span {
     position: absolute;
-    top: -5px;
+    top: -8px;
     right: 1px;
-    width: 7px;
-    height: 7px;
-    border: 1px solid rgba(255, 255, 255, .65);
+    width: 10px;
+    height: 10px;
+    border: 1px solid rgba(255, 255, 255, .75);
     border-radius: 50%;
-    background: var(--amber);
+    background:
+      radial-gradient(circle at 35% 30%, #ffffff 0 18%, transparent 20%),
+      #dcecf4;
+    box-shadow: 0 2px 8px rgba(237, 245, 250, .32);
+  }
+
+  .winter-edition {
+    position: absolute;
+    left: 0;
+    bottom: 10px;
+    color: var(--steel);
+    font: 600 .48rem/1 var(--font-mono);
+    letter-spacing: .16em;
   }
 
   .platforms {
@@ -267,20 +384,24 @@ import platforms from "../data/platforms.json";
     position: relative;
     min-height: clamp(92px, 14vw, 112px);
     display: grid;
-    grid-template-columns: 28px minmax(0, 1fr) 44px;
+    grid-template-columns: 28px minmax(0, 1fr) 72px;
     align-items: center;
     gap: 12px;
     padding: 14px 14px 14px 16px;
     overflow: hidden;
-    border: 1px solid rgba(168, 221, 245, .18);
+    border: 1px solid rgba(168, 221, 245, .28);
     border-radius: var(--radius);
     background:
-      linear-gradient(135deg, rgba(255, 255, 255, .055), transparent 38%),
-      linear-gradient(145deg, rgba(23, 38, 58, .92), rgba(16, 27, 43, .88));
+      linear-gradient(135deg, rgba(237, 245, 250, .12) 0, rgba(168, 221, 245, .055) 18%, transparent 42%),
+      repeating-linear-gradient(115deg, rgba(168, 221, 245, .018) 0 1px, transparent 1px 6px),
+      linear-gradient(145deg, rgba(24, 46, 68, .86), rgba(12, 27, 44, .82));
     box-shadow:
-      inset 0 1px rgba(255, 255, 255, .055),
-      0 10px 30px rgba(3, 9, 18, .12);
-    backdrop-filter: blur(10px);
+      inset 0 1px rgba(237, 245, 250, .24),
+      inset 0 5px 14px rgba(168, 221, 245, .025),
+      inset 0 -1px rgba(168, 221, 245, .06),
+      0 12px 34px rgba(3, 9, 18, .22),
+      0 0 16px rgba(168, 221, 245, .025);
+    backdrop-filter: blur(14px) saturate(115%);
     color: inherit;
     text-decoration: none;
     -webkit-tap-highlight-color: transparent;
@@ -308,6 +429,7 @@ import platforms from "../data/platforms.json";
     background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .035), transparent);
     content: "";
     transform: rotate(18deg);
+    transition: left .35s ease, opacity .35s ease;
   }
 
   .platform-link:active {
@@ -322,7 +444,7 @@ import platforms from "../data/platforms.json";
     align-self: start;
     padding-top: 6px;
     color: var(--amber);
-    font: 500 .62rem/1 var(--font-mono);
+    font: 600 .72rem/1 var(--font-mono);
     font-variant-numeric: tabular-nums;
   }
 
@@ -344,8 +466,8 @@ import platforms from "../data/platforms.json";
   .platform-copy p {
     margin: 7px 0 0;
     color: var(--steel);
-    font: 600 clamp(.52rem, 1.4vw, .63rem)/1.35 var(--font-mono);
-    letter-spacing: .055em;
+    font: 600 clamp(.58rem, 1.5vw, .68rem)/1.42 var(--font-mono);
+    letter-spacing: .065em;
     text-transform: uppercase;
   }
 
@@ -353,15 +475,29 @@ import platforms from "../data/platforms.json";
     display: contents;
   }
 
-  .platform-tag {
+  .platform-badge {
     position: absolute;
-    top: 12px;
-    right: 14px;
-    color: var(--steel);
-    font: 600 .48rem/1.2 var(--font-mono);
-    letter-spacing: .08em;
-    text-align: right;
-    text-transform: uppercase;
+    top: 10px;
+    right: 12px;
+    padding: 5px 7px;
+    border: 1px solid rgba(168, 221, 245, .24);
+    border-radius: 999px;
+    background: rgba(168, 221, 245, .065);
+    color: var(--ice);
+    font: 700 .48rem/1 var(--font-mono);
+    letter-spacing: .12em;
+  }
+
+  .platform-star {
+    position: absolute;
+    top: 9px;
+    right: 13px;
+    color: #f1bc82;
+    font-size: 1.18rem;
+    line-height: 1;
+    text-shadow:
+      0 0 8px rgba(233, 166, 106, .58),
+      0 0 16px rgba(233, 166, 106, .24);
   }
 
   .platform-arrow {
@@ -369,25 +505,31 @@ import platforms from "../data/platforms.json";
     grid-row: 1;
     justify-self: end;
     align-self: end;
-    width: 36px;
-    height: 36px;
-    display: grid;
-    place-items: center;
+    width: 72px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding-inline: 8px;
     border: 1px solid rgba(168, 221, 245, .22);
-    border-radius: 50%;
+    border-radius: 999px;
     background: rgba(168, 221, 245, .025);
     color: var(--ice);
-    transition: border-color .18s ease, background-color .18s ease, transform .18s ease, box-shadow .18s ease;
+    transition: border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
   }
 
-  .platform-arrow svg {
-    width: 15px;
-    height: 15px;
-    fill: none;
-    stroke: currentColor;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    stroke-width: 1.5;
+  .action-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--ice);
+    box-shadow: 0 0 8px rgba(168, 221, 245, .5);
+  }
+
+  .action-label {
+    font: 700 .46rem/1 var(--font-mono);
+    letter-spacing: .08em;
   }
 
   .platform-link:focus-visible {
@@ -401,7 +543,7 @@ import platforms from "../data/platforms.json";
     }
 
     .site-header {
-      min-height: 82px;
+      min-height: 92px;
     }
 
     .platform-list {
@@ -411,7 +553,7 @@ import platforms from "../data/platforms.json";
 
     .platform-link {
       min-height: 116px;
-      grid-template-columns: 32px minmax(0, 1fr) 44px;
+      grid-template-columns: 32px minmax(0, 1fr) 72px;
       gap: 14px;
       padding: 17px 18px 17px 20px;
     }
@@ -424,29 +566,94 @@ import platforms from "../data/platforms.json";
   }
 
   @media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+    .winter-landscape {
+      height: clamp(150px, 28vh, 260px);
+      opacity: .48;
+    }
+
+    .winter-landscape::before,
+    .winter-landscape::after {
+      width: 210px;
+      opacity: .62;
+    }
+
+    .platform-arrow {
+      width: 82px;
+      height: 38px;
+      gap: 7px;
+    }
+
+    .action-dot {
+      width: 7px;
+      height: 7px;
+    }
+
+    .action-label {
+      font-size: .54rem;
+    }
+
     .platform-link:hover {
-      border-color: rgba(168, 221, 245, .48);
+      border-color: rgba(168, 221, 245, .62);
       background:
-        linear-gradient(135deg, rgba(168, 221, 245, .09), transparent 42%),
-        linear-gradient(145deg, rgba(29, 48, 73, .96), rgba(16, 27, 43, .94));
+        linear-gradient(145deg, rgba(237, 245, 250, .15) 0, rgba(168, 221, 245, .08) 28%, transparent 48%),
+        linear-gradient(145deg, rgba(31, 57, 82, .92), rgba(16, 38, 61, .86));
       box-shadow:
-        inset 0 1px rgba(255, 255, 255, .08),
-        0 14px 34px rgba(3, 9, 18, .24),
-        0 0 18px rgba(168, 221, 245, .055);
+        inset 0 1px rgba(237, 245, 250, .22),
+        0 14px 34px rgba(3, 9, 18, .28),
+        0 0 22px rgba(168, 221, 245, .11);
       transform: translateY(-3px);
+    }
+
+    .platform-link:hover::after {
+      left: 82%;
+      opacity: 1;
     }
 
     .platform-link:hover .platform-arrow {
       border-color: rgba(168, 221, 245, .62);
       background: rgba(168, 221, 245, .09);
       box-shadow: 0 0 14px rgba(168, 221, 245, .12);
-      transform: translateX(4px);
+    }
+
+    .platform-link:hover .action-dot {
+      animation: action-pulse 1.2s ease-in-out infinite;
     }
   }
 
   @media (min-width: 1400px) {
     .page {
       max-width: 1180px;
+    }
+  }
+
+  @keyframes action-pulse {
+    0%, 100% {
+      box-shadow: 0 0 6px rgba(168, 221, 245, .38);
+      transform: scale(1);
+    }
+    50% {
+      box-shadow: 0 0 13px rgba(168, 221, 245, .72);
+      transform: scale(1.18);
+    }
+  }
+
+  @media (max-width: 639px) {
+    .winter-landscape {
+      height: 90px;
+      opacity: .24;
+    }
+
+    .flake--soft,
+    .flake--foreground {
+      display: none;
+    }
+
+    .snowfall i:nth-of-type(3n) {
+      display: none;
+    }
+
+    .winter-edition {
+      bottom: 10px;
     }
   }
 

@@ -1,44 +1,39 @@
 [
   {
     "name": "RDLive",
-    "description": "Svi sportovi / kanali",
+    "description": "Svi sportovi i svi kanali",
     "url": "https://rdaily.pk/",
-    "tag": "Featured"
+    "star": true
   },
   {
     "name": "PPV",
-    "description": "Strani sport / streamovi",
+    "description": "Strani sportovi i strani kanali",
     "url": "https://ppv.st/",
-    "tag": "Featured"
+    "star": true
   },
   {
     "name": "JaGledam",
-    "description": "Balkanski kanali",
-    "url": "https://www.jagledam.com/",
-    "tag": "Regionalno"
+    "description": "Domaći kanali",
+    "url": "https://www.jagledam.com/"
   },
   {
     "name": "TVBosna",
     "description": "Domaći kanali",
-    "url": "https://wwwtvbosnacom.blogspot.com/",
-    "tag": "BH"
+    "url": "https://wwwtvbosnacom.blogspot.com/"
   },
   {
     "name": "BHLiga",
-    "description": "Liga sadržaj / sport",
-    "url": "https://bhliga.com/",
-    "tag": "Sport"
+    "description": "Svi sportovi i svi kanali",
+    "url": "https://bhliga.com/"
   },
   {
     "name": "TotalSportek",
-    "description": "Strani sport / backup",
-    "url": "https://totalsportekl.is/",
-    "tag": "Backup"
+    "description": "Strani kanali backup",
+    "url": "https://totalsportekl.is/"
   },
   {
     "name": "HesGoal",
-    "description": "Strani sport / backup",
-    "url": "https://www.hesgoal.zone/",
-    "tag": "Backup"
+    "description": "Strani kanali backup",
+    "url": "https://www.hesgoal.zone/"
   }
 ]
