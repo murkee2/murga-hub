@@ -289,6 +289,7 @@ import platforms from "../data/platforms.json";
     min-height: 88px;
     display: flex;
     align-items: center;
+    justify-content: center;
     border-bottom: 1px solid rgba(168, 221, 245, .17);
   }
 
@@ -544,6 +545,7 @@ import platforms from "../data/platforms.json";
 
     .site-header {
       min-height: 92px;
+      justify-content: flex-start;
     }
 
     .platform-list {
@@ -653,7 +655,9 @@ import platforms from "../data/platforms.json";
     }
 
     .winter-edition {
+      left: 50%;
       bottom: 10px;
+      transform: translateX(-50%);
     }
   }
 
