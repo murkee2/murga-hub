@@ -1,0 +1,44 @@
+[
+  {
+    "name": "RDLive",
+    "description": "Svi sportovi / kanali",
+    "url": "https://rdaily.pk/",
+    "tag": "Featured"
+  },
+  {
+    "name": "PPV",
+    "description": "Strani sport / streamovi",
+    "url": "https://ppv.st/",
+    "tag": "Featured"
+  },
+  {
+    "name": "JaGledam",
+    "description": "Balkanski kanali",
+    "url": "https://www.jagledam.com/",
+    "tag": "Regionalno"
+  },
+  {
+    "name": "TVBosna",
+    "description": "Domaći kanali",
+    "url": "https://wwwtvbosnacom.blogspot.com/",
+    "tag": "BH"
+  },
+  {
+    "name": "BHLiga",
+    "description": "Liga sadržaj / sport",
+    "url": "https://bhliga.com/",
+    "tag": "Sport"
+  },
+  {
+    "name": "TotalSportek",
+    "description": "Strani sport / backup",
+    "url": "https://totalsportekl.is/",
+    "tag": "Backup"
+  },
+  {
+    "name": "HesGoal",
+    "description": "Strani sport / backup",
+    "url": "https://www.hesgoal.zone/",
+    "tag": "Backup"
+  }
+]
